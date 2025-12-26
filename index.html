@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant app</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Add Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column gap-4">
+    <header class="container-fluid position-fixed bg-warning-subtle z-3">
+        <nav class="navbar navbar-expand-xl ">
+            <div class="container d-flex justify-content-between py-2">
+                <a href="/" class="navbar-brand">FiveFingers</a>
+                <div class="d-flex gap-4 d-none d-xl-flex">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Menu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#">Contact</a>
+                        </li>
+                    </ul>
+                    <button class="btn btn-warning">Order now</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="position-relative vh-100 overflow-hidden">
+
+        <div class="bg-dark bg-opacity-50 position-absolute top-0 start-0 w-100 h-100"></div>
+
+        <div
+            class="d-flex col-9 col-md-6 flex-column align-items-center position-absolute top-50 start-50 translate-middle">
+            <div class="d-flex flex-column align-items-center">
+                <h1 class="text-white text-center display-1 lh-1">The best sharwamas closest to you</h1>
+                <p class="text-white text-center w-75">Experience the authentic taste of our delicious shawarmas, made
+                    with
+                    fresh
+                    ingredients and
+                    traditional spices. Order now and satisfy your cravings!</p>
+            </div>
+            <button class="btn btn-warning col-6 col-md-3">Order now</button>
+
+        </div>
+        <img class="img-fluid w-100 h-100 " src="/images/ryan-concepcion-50KffXbjIOg-unsplash.jpg" alt="hero_img">
+
+
+    </section>
+
+    <section class="container d-flex flex-column mt-4 mb-4">
+        <p class="fs-3">Our menu</p>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3">
+
+            <!-- Item 1 -->
+            <div class="col d-flex flex-column gap-2">
+                <img class="img-fluid" src="/images/likemeat-CbNAuxSZTFo-unsplash.jpg" alt="grid_img">
+                <div class="d-flex flex-column gap-1">
+                    <p class="fs-5 m-0">Shawarma</p>
+                    <p class="m-0">Laced with cheese</p>
+                    <p class="fs-5 m-0">$20.00</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="col d-flex flex-column gap-2">
+                <img class="img-fluid" src="/images/david-foodphototasty-E94j3rMcxlw-unsplash.jpg" alt="grid_img">
+                <div class="d-flex flex-column gap-1">
+                    <p class="fs-5 m-0">Shawarma</p>
+                    <p class="m-0">With extra sauces</p>
+                    <p class="fs-5 m-0">$20.00</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col d-flex flex-column gap-2">
+                <img class="img-fluid" src="/images/caitlin-greene-QDM6-fFKP0s-unsplash.jpg" alt="grid_img">
+                <div class="d-flex flex-column gap-1">
+                    <p class="fs-5 m-0">Cheese cake</p>
+                    <p class="m-0">With strawberry topping</p>
+                    <p class="fs-5 m-0">$20.00</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container mt-4 mb-4">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-xl-2 ">
+            <div class="col d-flex flex-column gap-2 ">
+                <img class="img-fluid" src="/images/phebe-tan-G0H58Z5aPog-unsplash.jpg" alt="grid_img">
+
+            </div>
+            <div class="col d-flex flex-column gap-4">
+                <div class="d-flex flex-column gap-4">
+                    <p class="fs-2 m-0">About FiveFingers</p>
+                    <p class="m-0">Welcome to FiveFingers, your go-to destination for mouthwatering shawarmas and
+                        delightful
+                        desserts. Our mission is to
+                        bring you the finest flavors crafted with fresh ingredients and authentic recipes. Whether
+                        you're craving a quick
+                        bite or a hearty meal, we are here to satisfy your taste buds. Join us and experience the
+                        perfect blend of tradition
+                        and taste!</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="container mt-4">
+        <div class="row row-cols-1 row-cols-lg-2">
+            <div class="col d-flex flex-column gap-2 p-0">
+                <p class="display-5 m-0">Contact us</p>
+
+            </div>
+            <div class="col d-flex flex-column gap-4 p-0">
+                <form class="d-flex flex-column gap-4">
+                    <div>
+                        <label for="fullName" class="form-label">Full name</label>
+                        <input type="text" class="form-control" id="fullName">
+                    </div>
+                    <div>
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                        <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                    </div>
+                    <div>
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" ria-label="With textarea"></textarea>
+                    </div>
+                    <button class="btn btn-warning w-25">Send message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-4">
+        <div class="container d-flex justify-content-between align-items-center">
+            <p class="m-0">&copy; 2023 FiveFingers. All rights reserved.</p>
+            <div class="d-flex gap-3">
+                <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
